@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:*YUVAN SHANKAR RAM K R * | | **Reg. No.:*26017383 * | |
+| Name: YUVAN SHANKAR RAM K R  | | Reg. No.: 26017383  | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:*BE-CSE * | |
+| Date: | | Batch / Section: BE-CSE  | |
 
 ---
 
